@@ -94,65 +94,65 @@ window.LUMISTEK_I18N = {
         /* --- Товар 2 / Product 2 --- */
         "p2.alt": "Lumistek WINDSHIELD PROTECTION",
         "p2.desc": "فيلم بولي يوريثان شفاف مصمم خصيصاً للزجاج الأمامي. يُعد أحدث الحلول المبتكرة لحماية الزجاج من الحصى المتطاير، الخدوش، والتشققات بكفاءة عالية.",
-        "p2.meterPrice": "280 د.إ",
+        "p2.meterPrice": "1,780 د.إ",
         "p2.name": "Lumistek WINDSHIELD",
-        "p2.rollPrice": "4,200 د.إ",
+        "p2.rollPrice": "5,700 د.إ",
         "p2.type": "حماية الزجاج الأمامي",
 
         /* --- Товар 3 / Product 3 --- */
         "p3.alt": "Lumistek CLEAR PRO",
         "p3.desc": "يتميز Clear Pro بوجود طبقة سيراميك علوية (Top Coat) تجعله مقاوماً لأقسى العوامل الخارجية. مثالي للسيارات ذات الألوان الفاتحة وللبلدان ذات المناخ الحار والقاسي مثل الخليج.",
-        "p3.meterPrice": "180 د.إ",
+        "p3.meterPrice": "1,680 د.إ",
         "p3.name": "Lumistek CLEAR PRO",
-        "p3.rollPrice": "2,550 د.إ",
+        "p3.rollPrice": "4,050 د.إ",
         "p3.type": "طبقة TOP COAT صلبة",
 
         /* --- Товар 4 / Product 4 --- */
         "p4.alt": "Lumistek MATE PROTECTION",
         "p4.desc": "فيلم حماية لامع ومطفي في نفس الوقت. يحافظ على لون السيارة الأصلي مع منحه مظهراً ساتانياً أنيقاً وجذاباً. خيار مثالي لعشاق التميز والسيارات الفاخرة.",
-        "p4.meterPrice": "210 د.إ",
+        "p4.meterPrice": "1,710 د.إ",
         "p4.name": "Lumistek MATTE",
-        "p4.rollPrice": "3,000 د.إ",
+        "p4.rollPrice": "4,500 د.إ",
         "p4.type": "حماية مطفية (مات ساتان)",
 
         /* --- Товар 5 / Product 5 --- */
         "p5.alt": "Lumistek CLEAR ULTRA PRO",
         "p5.desc": "عندما لا تكفي سماكة 190 ميكرون، نقدم لك \"الدرع المعزز\". فيلم بسماكة 215 ميكرون (بدون بطانة) مصمم لتوفير حماية قصوى ضد الصدمات القوية والحصى على الطرق السريعة.",
-        "p5.meterPrice": "210 د.إ",
+        "p5.meterPrice": "1,710 د.إ",
         "p5.name": "Lumistek ULTRA PRO",
-        "p5.rollPrice": "3,150 د.إ",
+        "p5.rollPrice": "4,650 د.إ",
         "p5.type": "طبقة TOP COAT لينة 215 ميكرون",
 
         /* --- Товар 6 / Product 6 --- */
         "p6.alt": "Lumistek ULTRA PRO ONE",
         "p6.desc": "السماكة (215 ميكرون) مدمجة مع طبقة علوية صلبة (Top Coat). توفر حماية غير قابلة للاختراق ضد المواد الكيميائية والأمطار الحمضية، ولن تصفر بمرور الوقت في مناخ دبي القاسي.",
-        "p6.meterPrice": "240 د.إ",
+        "p6.meterPrice": "1,740 د.إ",
         "p6.name": "Lumistek ULTRA ONE",
-        "p6.rollPrice": "3,550 د.إ",
+        "p6.rollPrice": "5,050 د.إ",
         "p6.type": "طبقة صلبة 215 ميكرون",
 
         /* --- Товар 7 / Product 7 --- */
         "p7.alt": "Lumistek MHP PLUS 5",
         "p7.desc": "فيلم معدني يتميز بقدرة عالية على حجب الأشعة تحت الحمراء وفوق البنفسجية، مما يحمي المقصورة من البهتان والحرارة الزائدة. نسبة نفاذية الضوء 5% (داكن جداً) لخصوصية تامة.",
-        "p7.meterPrice": "25 د.إ",
+        "p7.meterPrice": "1,525 د.إ",
         "p7.name": "Lumistek MHP PLUS 5",
-        "p7.rollPrice": "650 د.إ",
+        "p7.rollPrice": "2,150 د.إ",
         "p7.type": "فيلم تظليل وعزل حراري (5%)",
 
         /* --- Товар 8 / Product 8 --- */
         "p8.alt": "Lumistek MHP PLUS 15",
         "p8.desc": "فيلم معدني يتميز بقدرة عالية على حجب الأشعة تحت الحمراء وفوق البنفسجية، مما يحمي المقصورة من البهتان والحرارة الزائدة. نسبة نفاذية الضوء 15% لمظهر أنيق ورؤية واضحة.",
-        "p8.meterPrice": "25 د.إ",
+        "p8.meterPrice": "1,525 د.إ",
         "p8.name": "Lumistek MHP PLUS 15",
-        "p8.rollPrice": "650 د.إ",
+        "p8.rollPrice": "2,150 د.إ",
         "p8.type": "فيلم تظليل وعزل حراري (15%)",
 
         /* --- Товар 9 / Product 9 --- */
         "p9.alt": "Lumistek MHP PLUS 35",
         "p9.desc": "فيلم معدني يتميز بقدرة عالية على حجب الأشعة تحت الحمراء وفوق البنفسجية، مما يحمي المقصورة من البهتان والحرارة الزائدة. نسبة نفاذية الضوء 35% مثالية للزجاج الأمامي والجانبي وفقاً لقوانين المرور.",
-        "p9.meterPrice": "25 د.إ",
+        "p9.meterPrice": "1,525 د.إ",
         "p9.name": "Lumistek MHP PLUS 35",
-        "p9.rollPrice": "650 د.إ",
+        "p9.rollPrice": "2,150 د.إ",
         "p9.type": "فيلم تظليل وعزل حراري (35%)",
 
         /* --- Товар 10 / Product 10 --- */
@@ -408,65 +408,65 @@ window.LUMISTEK_I18N = {
         /* --- Товар 2 / Product 2 --- */
         "p2.alt": "Lumistek WINDSHIELD PROTECTION",
         "p2.desc": "A transparent polyurethane film designed specifically for the windshield. It is the latest innovative solution for protecting glass from flying stones, scratches and cracks with high efficiency.",
-        "p2.meterPrice": "AED 280",
+        "p2.meterPrice": "AED 1,780",
         "p2.name": "Lumistek WINDSHIELD",
-        "p2.rollPrice": "AED 4,200",
+        "p2.rollPrice": "AED 5,700",
         "p2.type": "Windshield protection",
 
         /* --- Товар 3 / Product 3 --- */
         "p3.alt": "Lumistek CLEAR PRO",
         "p3.desc": "Clear Pro features a ceramic top coat that makes it resistant to the harshest external factors. Ideal for light-coloured cars and for countries with a hot, severe climate such as the Gulf.",
-        "p3.meterPrice": "AED 180",
+        "p3.meterPrice": "AED 1,680",
         "p3.name": "Lumistek CLEAR PRO",
-        "p3.rollPrice": "AED 2,550",
+        "p3.rollPrice": "AED 4,050",
         "p3.type": "Hard TOP COAT layer",
 
         /* --- Товар 4 / Product 4 --- */
         "p4.alt": "Lumistek MATE PROTECTION",
         "p4.desc": "A film that is glossy and matte at the same time. It preserves the car's original colour while giving it an elegant, attractive satin look. An ideal choice for those who value distinction and luxury cars.",
-        "p4.meterPrice": "AED 210",
+        "p4.meterPrice": "AED 1,710",
         "p4.name": "Lumistek MATTE",
-        "p4.rollPrice": "AED 3,000",
+        "p4.rollPrice": "AED 4,500",
         "p4.type": "Matte protection (satin matte)",
 
         /* --- Товар 5 / Product 5 --- */
         "p5.alt": "Lumistek CLEAR ULTRA PRO",
         "p5.desc": "When 190 microns is not enough, we offer you the \"reinforced shield\". A 215-micron film (without liner) designed to provide maximum protection against heavy impacts and stone chips on motorways.",
-        "p5.meterPrice": "AED 210",
+        "p5.meterPrice": "AED 1,710",
         "p5.name": "Lumistek ULTRA PRO",
-        "p5.rollPrice": "AED 3,150",
+        "p5.rollPrice": "AED 4,650",
         "p5.type": "Soft TOP COAT layer, 215 microns",
 
         /* --- Товар 6 / Product 6 --- */
         "p6.alt": "Lumistek ULTRA PRO ONE",
         "p6.desc": "215-micron thickness combined with a hard top coat. It provides impenetrable protection against chemicals and acid rain, and will not yellow over time in Dubai's harsh climate.",
-        "p6.meterPrice": "AED 240",
+        "p6.meterPrice": "AED 1,740",
         "p6.name": "Lumistek ULTRA ONE",
-        "p6.rollPrice": "AED 3,550",
+        "p6.rollPrice": "AED 5,050",
         "p6.type": "Hard layer, 215 microns",
 
         /* --- Товар 7 / Product 7 --- */
         "p7.alt": "Lumistek MHP PLUS 5",
         "p7.desc": "A metallic film with a high capability of blocking infrared and ultraviolet rays, protecting the cabin from fading and excess heat. Light transmission of 5% (very dark) for complete privacy.",
-        "p7.meterPrice": "AED 25",
+        "p7.meterPrice": "AED 1,525",
         "p7.name": "Lumistek MHP PLUS 5",
-        "p7.rollPrice": "AED 650",
+        "p7.rollPrice": "AED 2,150",
         "p7.type": "Tint & heat insulation film (5%)",
 
         /* --- Товар 8 / Product 8 --- */
         "p8.alt": "Lumistek MHP PLUS 15",
         "p8.desc": "A metallic film with a high capability of blocking infrared and ultraviolet rays, protecting the cabin from fading and excess heat. Light transmission of 15% for an elegant look and clear visibility.",
-        "p8.meterPrice": "AED 25",
+        "p8.meterPrice": "AED 1,525",
         "p8.name": "Lumistek MHP PLUS 15",
-        "p8.rollPrice": "AED 650",
+        "p8.rollPrice": "AED 2,150",
         "p8.type": "Tint & heat insulation film (15%)",
 
         /* --- Товар 9 / Product 9 --- */
         "p9.alt": "Lumistek MHP PLUS 35",
         "p9.desc": "A metallic film with a high capability of blocking infrared and ultraviolet rays, protecting the cabin from fading and excess heat. Light transmission of 35% - ideal for windshields and side windows in line with traffic regulations.",
-        "p9.meterPrice": "AED 25",
+        "p9.meterPrice": "AED 1,525",
         "p9.name": "Lumistek MHP PLUS 35",
-        "p9.rollPrice": "AED 650",
+        "p9.rollPrice": "AED 2,150",
         "p9.type": "Tint & heat insulation film (35%)",
 
         /* --- Товар 10 / Product 10 --- */

@@ -39,7 +39,7 @@
 window.LUMISTEK_CATALOG = {
 
     /* Дата последнего изменения — обновляется админкой автоматически. */
-    updated: '2026-11-13',
+    updated: '2026-12-08',
 
     /* ------------------------------------------------------------------
      *  РАЗДЕЛЫ КАТАЛОГА
@@ -101,8 +101,8 @@ window.LUMISTEK_CATALOG = {
             descriptionEn: 'CLEAR PRO is one of the premium materials, distinguished by its ceramic Top Coat layer, which makes it resistant to the most aggressive external factors. It is ideal for white and light colors and for countries with hot and harsh climates.',
             descriptionAr: 'تُعد CLEAR PRO من بين المواد الممتازة، وتتميز بوجود طبقة سيراميك Top Coat، مما يجعلها مقاومة لأشد العوامل الخارجية قسوة. وهي مثالية للألوان البيضاء والفاتحة وللبلدان ذات المناخ الحار والقاسي.',
             units: [
-                { key: 'roll', label: 'Рулон 1,52 × 15 м', labelEn: 'Roll 1.52 × 15 m', labelAr: 'لفة 1.52 × 15 م', price: 3800, note: 'AED 255 за метр', noteEn: 'AED 255 per meter', noteAr: '255 درهم للمتر' },
-                { key: 'meter', label: 'За метр (1,52 м шириной)', labelEn: 'Per meter (1.52 m wide)', labelAr: 'للمتر (عرض 1.52 متر)', price: 255, note: '', noteEn: '', noteAr: '' }
+                { key: 'roll', label: 'Рулон 1,52 × 15 м', labelEn: 'Roll 1.52 × 15 m', labelAr: 'لفة 1.52 × 15 م', price: 5300, note: 'AED 355 за метр', noteEn: 'AED 355 per meter', noteAr: '355 درهم للمتر' },
+                { key: 'meter', label: 'За метр (1,52 м шириной)', labelEn: 'Per meter (1.52 m wide)', labelAr: 'للمتر (عرض 1.52 متر)', price: 355, note: '', noteEn: '', noteAr: '' }
             ],
             spec: ['Керамический Top Coat', 'Не желтеет', 'Для жаркого климата'],
             specEn: ['Ceramic Top Coat', 'Non-yellowing.', 'For hot climates'],
@@ -126,8 +126,8 @@ window.LUMISTEK_CATALOG = {
             descriptionEn: 'There are also matte anti-gravel films. They are designed for both cars painted with matte paint and cars of any body color to preserve the original color but make it matte. One such film is the premium matte stone chip protection film LUMISTEK MATTE PROTECTION.',
             descriptionAr: 'توجد أيضًا أشرطة حماية من الحصى غير لامعة. وهي مصممة لكل من السيارات المطلية بطلاء غير لامع والسيارات ذات أي لون هيكل، وذلك للحفاظ على اللون الأصلي ولكن بجعله غير لامع. أحد هذه الأغشية هو الغشاء غير اللامع الممتاز للحماية من الحصى LUMISTEK MATTE PROTECTION.',
             units: [
-                { key: 'roll', label: 'Рулон 1,52 × 15 м', labelEn: 'Roll 1.52 × 15 m', labelAr: 'لفة 1.52 × 15 م', price: 4000, note: 'AED 270 за метр', noteEn: 'AED 270 per meter', noteAr: '270 درهم للمتر' },
-                { key: 'meter', label: 'За метр (1,52 м шириной)', labelEn: 'Per meter (1.52 m wide)', labelAr: 'للمتر (عرض 1.52 متر)', price: 270, note: '', noteEn: '', noteAr: '' }
+                { key: 'roll', label: 'Рулон 1,52 × 15 м', labelEn: 'Roll 1.52 × 15 m', labelAr: 'لفة 1.52 × 15 م', price: 5500, note: 'AED 370 за метр', noteEn: 'AED 370 per meter', noteAr: '370 درهم للمتر' },
+                { key: 'meter', label: 'За метр (1,52 м шириной)', labelEn: 'Per meter (1.52 m wide)', labelAr: 'للمتر (عرض 1.52 متر)', price: 370, note: '', noteEn: '', noteAr: '' }
             ],
             spec: ['Матовый сатин', 'Антигравийная', 'Сохраняет цвет кузова'],
             specEn: ['Matte satin', 'Anti-gravel', 'Preserves the color of the body'],
@@ -151,8 +151,8 @@ window.LUMISTEK_CATALOG = {
             descriptionEn: 'The ideal product when 190 microns is not enough to provide a high level of protection. That\'s why Lumistek experts set out to develop reinforced "armor" for cars. The result of long and painstaking work was the emergence of a unique material called Lumistek Clear Ultra Pro. The distinctive feature of this anti-gravel film is its increased thickness of 215 microns, without a liner.',
             descriptionAr: 'المنتج المثالي عندما لا يكون 190 ميكرومتر كافيًا لتوفير مستوى عالٍ من الحماية. لهذا السبب شرع خبراء شركة Lumistek في تطوير "درع" معزز للسيارات. وكانت نتيجة العمل الطويل والشاق ظهور مادة فريدة من نوعها أُطلق عليها اسم Lumistek Clear Ultra Pro. تتمثل السمة المميزة لطبقة الحماية من الحصى هذه في سُمكها الزائد — 215 ميكرومتر، بدون طبقة حماية.',
             units: [
-                { key: 'roll', label: 'Рулон 1,52 × 15 м', labelEn: 'Roll 1.52 × 15 m', labelAr: 'لفة 1.52 × 15 م', price: 3590, note: 'AED 239 за метр', noteEn: 'AED 239 per meter', noteAr: '239 درهم للمتر' },
-                { key: 'meter', label: 'За метр (1,52 м шириной)', labelEn: 'Per meter (1.52 m wide)', labelAr: 'للمتر (عرض 1.52 متر)', price: 239, note: '', noteEn: '', noteAr: '' }
+                { key: 'roll', label: 'Рулон 1,52 × 15 м', labelEn: 'Roll 1.52 × 15 m', labelAr: 'لفة 1.52 × 15 م', price: 5090, note: 'AED 339 за метр', noteEn: 'AED 339 per meter', noteAr: '339 درهم للمتر' },
+                { key: 'meter', label: 'За метр (1,52 м шириной)', labelEn: 'Per meter (1.52 m wide)', labelAr: 'للمتر (عرض 1.52 متر)', price: 339, note: '', noteEn: '', noteAr: '' }
             ],
             spec: ['Толщина 215 мкм', 'Мягкий Top Coat', 'Без лайнера'],
             specEn: ['Thickness 215 µm', 'Soft Top Coat', 'Without a liner'],
@@ -176,8 +176,8 @@ window.LUMISTEK_CATALOG = {
             descriptionEn: 'The distinctive feature of LUMISTEK ULTRA PRO ONE is its hard TOP COAT and a thickness of 215 microns. Protection against the chemical effects of reagents, so the film will not yellow over time. Ideal for countries with an aggressively hot climate.',
             descriptionAr: 'السمة المميزة لـ LUMISTEK ULTRA PRO ONE هي طبقة التشطيب الصلبة وسُمكها البالغ 215 ميكرومتر. حماية من التأثيرات الكيميائية للمواد الكاشفة، وبالتالي لن يصفر اللون مع مرور الوقت. مثالية للبلدان ذات المناخ الحار القاسي.',
             units: [
-                { key: 'roll', label: 'Рулон 1,52 × 15 м', labelEn: 'Roll 1.52 × 15 m', labelAr: 'لفة 1.52 × 15 م', price: 4500, note: 'AED 300 за метр', noteEn: 'AED 269 per meter', noteAr: '300 درهم للمتر' },
-                { key: 'meter', label: 'За метр (1,52 м шириной)', labelEn: 'Per meter (1.52 m wide)', labelAr: 'للمتر (عرض 1.52 متر)', price: 300, note: '', noteEn: '', noteAr: '' }
+                { key: 'roll', label: 'Рулон 1,52 × 15 м', labelEn: 'Roll 1.52 × 15 m', labelAr: 'لفة 1.52 × 15 م', price: 6000, note: 'AED 400 за метр', noteEn: 'AED 400 per meter', noteAr: '400 درهم للمتر' },
+                { key: 'meter', label: 'За метр (1,52 м шириной)', labelEn: 'Per meter (1.52 m wide)', labelAr: 'للمتر (عرض 1.52 متر)', price: 400, note: '', noteEn: '', noteAr: '' }
             ],
             spec: ['Толщина 215 мкм', 'Твёрдый Top Coat', 'Стойкость к реагентам'],
             specEn: ['Thickness 215 microns', 'Hard Top Coat', 'Durability to Chemical Agents'],
@@ -202,10 +202,10 @@ window.LUMISTEK_CATALOG = {
             descriptionEn: '',
             descriptionAr: '',
             units: [
-                { key: 'roll', label: 'Рулон 1,52 × 15 м', labelEn: 'Roll 1.52 × 15 m', labelAr: 'لفة 1.52 × 15 م', price: 749, note: 'AED 49 per meter', noteEn: 'AED 49 per meter', noteAr: '49 درهم للمتر' },
-                { key: 'm5', label: 'Отрез · светопропускание 5%', labelEn: 'Cut · light transmittance 5%', labelAr: 'قطعة قماش · نفاذية الضوء 5%', price: 49, note: 'цена за метр', noteEn: 'Price per meter', noteAr: 'سعر المتر' },
-                { key: 'm15', label: 'Отрез · светопропускание 15%', labelEn: 'Cut · light transmittance 15%', labelAr: 'قطعة قماش · نفاذية الضوء 15%', price: 49, note: 'цена за метр', noteEn: 'Price per meter', noteAr: 'سعر المتر' },
-                { key: 'm35', label: 'Отрез · светопропускание 35%', labelEn: 'Cut · light transmittance 35%', labelAr: 'قطعة قماش · نسبة نفاذية الضوء 35%', price: 49, note: 'цена за метр', noteEn: 'Price per meter', noteAr: 'السعر للمتر' }
+                { key: 'roll', label: 'Рулон 1,52 × 15 м', labelEn: 'Roll 1.52 × 15 m', labelAr: 'لفة 1.52 × 15 م', price: 2249, note: 'AED 149 per meter', noteEn: 'AED 149 per meter', noteAr: '149 درهم للمتر' },
+                { key: 'm5', label: 'Отрез · светопропускание 5%', labelEn: 'Cut · light transmittance 5%', labelAr: 'قطعة قماش · نفاذية الضوء 5%', price: 1549, note: 'цена за метр', noteEn: 'Price per meter', noteAr: 'سعر المتر' },
+                { key: 'm15', label: 'Отрез · светопропускание 15%', labelEn: 'Cut · light transmittance 15%', labelAr: 'قطعة قماش · نفاذية الضوء 15%', price: 1549, note: 'цена за метр', noteEn: 'Price per meter', noteAr: 'سعر المتر' },
+                { key: 'm35', label: 'Отрез · светопропускание 35%', labelEn: 'Cut · light transmittance 35%', labelAr: 'قطعة قماش · نسبة نفاذية الضوء 35%', price: 1549, note: 'цена за метр', noteEn: 'Price per meter', noteAr: 'السعر للمتر' }
             ],
             spec: ['Металлизированная', 'Задерживает ИК и УФ', '5% / 15% / 35%'],
             specEn: ['Metallized', 'Blocks IR and UV radiation', '5% / 15% / 35%'],
@@ -230,8 +230,8 @@ window.LUMISTEK_CATALOG = {
             descriptionEn: 'LUMISTEK WINDSHIELD PROTECTION transparent polyurethane film for windshields is one of the latest innovative solutions in the field of protective materials for safeguarding vehicle windshields. This is one of the best ways to protect the windshield from chips, scratches, cracks, and other defects.',
             descriptionAr: 'يُعدّ غشاء البولي يوريثين الشفاف للزجاج LUMISTEK WINDSHIELD PROTECTION أحد أحدث الحلول المبتكرة في مجال المواد الواقية لحماية الزجاج الأمامي للمركبات. وهي إحدى أفضل الطرق لحماية الزجاج الأمامي من التشققات والخدوش والشقوق وغيرها من العيوب.',
             units: [
-                { key: 'roll', label: 'Рулон 1,52 × 15 м', labelEn: 'Roll 1.52 × 15 m', labelAr: 'لفة 1.52 × 15 م', price: 4690, note: 'AED 319 за метр', noteEn: 'AED 319 per meter', noteAr: '319 درهم للمتر' },
-                { key: 'meter', label: 'За метр (1,52 м шириной)', labelEn: 'Per meter (1.52 m wide)', labelAr: 'للمتر (عرض 1.52 متر)', price: 319, note: '', noteEn: '', noteAr: '' }
+                { key: 'roll', label: 'Рулон 1,52 × 15 м', labelEn: 'Roll 1.52 × 15 m', labelAr: 'لفة 1.52 × 15 م', price: 6190, note: 'AED 419 за метр', noteEn: 'AED 419 per meter', noteAr: '419 درهم للمتر' },
+                { key: 'meter', label: 'За метр (1,52 м шириной)', labelEn: 'Per meter (1.52 m wide)', labelAr: 'للمتر (عرض 1.52 متر)', price: 419, note: '', noteEn: '', noteAr: '' }
             ],
             spec: ['Прозрачная', 'Защита от сколов', 'Made in Korea'],
             specEn: ['Clear', 'Protection against chipping', 'Made in Korea'],
